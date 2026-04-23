@@ -1,0 +1,2 @@
+$TotalSize = (Get-CimInstance -ClassName Win32_DiskDrive | Measure-Object -Property Size -Sum).Sum
+Write-Host "总硬盘容量: $([math]::Round($TotalSize / 1GB, 2)) GB"

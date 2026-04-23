@@ -1,0 +1,874 @@
+{
+	"info": {
+		"_postman_id": "cce3765e-6128-4c99-bf81-f7eb9132297f",
+		"name": "DataService",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "ActiveDataService",
+			"item": [
+				{
+					"name": "GetAllActiveEvents",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "accept-encoding",
+								"value": "gzip, deflate"
+							},
+							{
+								"key": "connection",
+								"value": "Keep-Alive"
+							},
+							{
+								"key": "content-length",
+								"value": "299",
+								"disabled": true
+							},
+							{
+								"key": "content-type",
+								"value": "text/xml; charset=utf-8"
+							},
+							{
+								"key": "expect",
+								"value": "100-continue"
+							},
+							{
+								"key": "host",
+								"value": "localhost:5555",
+								"disabled": true
+							},
+							{
+								"key": "soapaction",
+								"value": "\"http://tempuri.org/IActiveDataService/GetAllActiveEvents\""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\">\r\n    <s:Body>\r\n    </s:Body>\r\n</s:Envelope>"
+						},
+						"url": {
+							"raw": "http://134.175.136.242:9999/ActiveDataService/",
+							"protocol": "http",
+							"host": [
+								"134",
+								"175",
+								"136",
+								"242"
+							],
+							"port": "9999",
+							"path": [
+								"ActiveDataService",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "AddSignalSubscribeList",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "accept-encoding",
+								"value": "gzip, deflate"
+							},
+							{
+								"key": "connection",
+								"value": "Keep-Alive"
+							},
+							{
+								"key": "content-length",
+								"value": "299",
+								"disabled": true
+							},
+							{
+								"key": "content-type",
+								"value": "text/xml; charset=utf-8"
+							},
+							{
+								"key": "expect",
+								"value": "100-continue"
+							},
+							{
+								"key": "host",
+								"value": "localhost:5555",
+								"disabled": true
+							},
+							{
+								"key": "soapaction",
+								"value": "\"http://tempuri.org/IActiveDataService/AddSignalSubscribeList\""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\">\r\n    <s:Body>\r\n        <AddSignalSubscribeList xmlns=\"http://tempuri.org/\">\r\n            <listSignalSubscribe xmlns:a=\"http://schemas.datacontract.org/2004/07/MGrid.Monitor.OracleEF.ActiveData\" xmlns:i=\"http://www.w3.org/2001/XMLSchema-instance\">\r\n                <a:ActiveSignalSubscribe z:Id=\"i1\" xmlns:z=\"http://schemas.microsoft.com/2003/10/Serialization/\"><a:ChangeTracker i:nil=\"true\"/>\r\n                    <a:EquipID>113</a:EquipID>\r\n                    <a:MonitorUnitID>1</a:MonitorUnitID>\r\n                    <a:Period>60</a:Period>\r\n                    <a:SignalID>-1</a:SignalID>\r\n                    <a:Status>0</a:Status>\r\n                    <a:SubType>0</a:SubType>\r\n                    <a:SubscribeTime i:nil=\"true\"/>\r\n                </a:ActiveSignalSubscribe>\r\n            </listSignalSubscribe>\r\n        </AddSignalSubscribeList>\r\n    </s:Body>\r\n</s:Envelope>"
+						},
+						"url": {
+							"raw": "http://134.175.136.242:9999/ActiveDataService/",
+							"protocol": "http",
+							"host": [
+								"134",
+								"175",
+								"136",
+								"242"
+							],
+							"port": "9999",
+							"path": [
+								"ActiveDataService",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "AddSignalSubscribe",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "accept-encoding",
+								"value": "gzip, deflate"
+							},
+							{
+								"key": "connection",
+								"value": "Keep-Alive"
+							},
+							{
+								"key": "content-length",
+								"value": "299",
+								"disabled": true
+							},
+							{
+								"key": "content-type",
+								"value": "text/xml; charset=utf-8"
+							},
+							{
+								"key": "expect",
+								"value": "100-continue"
+							},
+							{
+								"key": "host",
+								"value": "localhost:5555",
+								"disabled": true
+							},
+							{
+								"key": "soapaction",
+								"value": "\"http://tempuri.org/IActiveDataService/AddSignalSubscribe\""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\">\r\n    <s:Body>\r\n       <AddSignalSubscribe xmlns=\"http://tempuri.org/\">\r\n          <startTime>2020-12-20T20:51:00</startTime><endTime>2020-12-22T10:56:59.8431296+08:00</endTime><stationCodeArrayStr/>\r\n        </AddSignalSubscribe>\r\n    </s:Body>\r\n  </s:Envelope>"
+						},
+						"url": {
+							"raw": "http://134.175.136.242:9999/ActiveDataService/",
+							"protocol": "http",
+							"host": [
+								"134",
+								"175",
+								"136",
+								"242"
+							],
+							"port": "9999",
+							"path": [
+								"ActiveDataService",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetActiveSignalsByEquipID",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "accept-encoding",
+								"value": "gzip, deflate"
+							},
+							{
+								"key": "connection",
+								"value": "Keep-Alive"
+							},
+							{
+								"key": "content-length",
+								"value": "299",
+								"disabled": true
+							},
+							{
+								"key": "content-type",
+								"value": "text/xml; charset=utf-8"
+							},
+							{
+								"key": "expect",
+								"value": "100-continue"
+							},
+							{
+								"key": "host",
+								"value": "localhost:5555",
+								"disabled": true
+							},
+							{
+								"key": "soapaction",
+								"value": "\"http://tempuri.org/IActiveDataService/GetActiveSignalsByEquipID\""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\"><s:Body xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><GetActiveSignalsByEquipID xmlns=\"http://tempuri.org/\"><equipId>24</equipId></GetActiveSignalsByEquipID></s:Body></s:Envelope>"
+						},
+						"url": {
+							"raw": "http://134.175.136.242:9999/ActiveDataService/",
+							"protocol": "http",
+							"host": [
+								"134",
+								"175",
+								"136",
+								"242"
+							],
+							"port": "9999",
+							"path": [
+								"ActiveDataService",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "AddCmdReq",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "accept-encoding",
+								"value": "gzip, deflate"
+							},
+							{
+								"key": "connection",
+								"value": "Keep-Alive"
+							},
+							{
+								"key": "content-length",
+								"value": "299",
+								"disabled": true
+							},
+							{
+								"key": "content-type",
+								"value": "text/xml; charset=utf-8"
+							},
+							{
+								"key": "expect",
+								"value": "100-continue"
+							},
+							{
+								"key": "host",
+								"value": "localhost:5555",
+								"disabled": true
+							},
+							{
+								"key": "soapaction",
+								"value": "\"http://tempuri.org/IActiveDataService/AddCommandReq\""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\">\r\n<s:Body>\r\n     <AddCommandReq xmlns=\"http://tempuri.org/\">\r\n           <equipId>28</equipId>\r\n           <commandId>10</commandId>\r\n           <paramId>1</paramId>\r\n           <floatValue>60</floatValue>\r\n           <datatype>0</datatype>\r\n           <stringvalue></stringvalue>\r\n     </AddCommandReq>\r\n</s:Body>\r\n</s:Envelope>"
+						},
+						"url": {
+							"raw": "http://134.175.136.242:9999/ActiveDataService/",
+							"protocol": "http",
+							"host": [
+								"134",
+								"175",
+								"136",
+								"242"
+							],
+							"port": "9999",
+							"path": [
+								"ActiveDataService",
+								""
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "DataConfigService",
+			"item": [
+				{
+					"name": "GetAllStation",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "accept-encoding",
+								"value": "gzip, deflate"
+							},
+							{
+								"key": "connection",
+								"value": "Keep-Alive"
+							},
+							{
+								"key": "content-length",
+								"value": "299",
+								"disabled": true
+							},
+							{
+								"key": "content-type",
+								"value": "text/xml; charset=utf-8"
+							},
+							{
+								"key": "expect",
+								"value": "100-continue"
+							},
+							{
+								"key": "host",
+								"value": "localhost:5555",
+								"disabled": true
+							},
+							{
+								"key": "soapaction",
+								"value": "\"http://tempuri.org/IDataConfigService/GetAllStations\""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\"><s:Body></s:Body></s:Envelope>"
+						},
+						"url": {
+							"raw": "http://134.175.136.242:9999/DataConfigService/",
+							"protocol": "http",
+							"host": [
+								"134",
+								"175",
+								"136",
+								"242"
+							],
+							"port": "9999",
+							"path": [
+								"DataConfigService",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetAllRoom",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "accept-encoding",
+								"value": "gzip, deflate"
+							},
+							{
+								"key": "connection",
+								"value": "Keep-Alive"
+							},
+							{
+								"key": "content-length",
+								"value": "299",
+								"disabled": true
+							},
+							{
+								"key": "content-type",
+								"value": "text/xml; charset=utf-8"
+							},
+							{
+								"key": "expect",
+								"value": "100-continue"
+							},
+							{
+								"key": "host",
+								"value": "localhost:5555",
+								"disabled": true
+							},
+							{
+								"key": "soapaction",
+								"value": "\"http://tempuri.org/IDataConfigService/GetAllRooms\""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\">\r\n    <s:Body>\r\n    </s:Body>\r\n</s:Envelope>"
+						},
+						"url": {
+							"raw": "http://134.175.136.242:9999/DataConfigService/",
+							"protocol": "http",
+							"host": [
+								"134",
+								"175",
+								"136",
+								"242"
+							],
+							"port": "9999",
+							"path": [
+								"DataConfigService",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetAllEquip",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "accept-encoding",
+								"value": "gzip, deflate"
+							},
+							{
+								"key": "connection",
+								"value": "Keep-Alive"
+							},
+							{
+								"key": "content-length",
+								"value": "299",
+								"disabled": true
+							},
+							{
+								"key": "content-type",
+								"value": "text/xml; charset=utf-8"
+							},
+							{
+								"key": "expect",
+								"value": "100-continue"
+							},
+							{
+								"key": "host",
+								"value": "localhost:5555",
+								"disabled": true
+							},
+							{
+								"key": "soapaction",
+								"value": "\"http://tempuri.org/IDataConfigService/GetAllCfgEquipments\""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\"><s:Body></s:Body></s:Envelope>"
+						},
+						"url": {
+							"raw": "http://134.175.136.242:9999/DataConfigService/",
+							"protocol": "http",
+							"host": [
+								"134",
+								"175",
+								"136",
+								"242"
+							],
+							"port": "9999",
+							"path": [
+								"DataConfigService",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetAllCamera",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "accept-encoding",
+								"value": "gzip, deflate"
+							},
+							{
+								"key": "connection",
+								"value": "Keep-Alive"
+							},
+							{
+								"key": "content-length",
+								"value": "299",
+								"disabled": true
+							},
+							{
+								"key": "content-type",
+								"value": "text/xml; charset=utf-8"
+							},
+							{
+								"key": "expect",
+								"value": "100-continue"
+							},
+							{
+								"key": "host",
+								"value": "localhost:5555",
+								"disabled": true
+							},
+							{
+								"key": "soapaction",
+								"value": "\"http://tempuri.org/IDataConfigService/GetAllCameras\""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\"><s:Body></s:Body></s:Envelope>"
+						},
+						"url": {
+							"raw": "http://134.175.136.242:9999/DataConfigService/",
+							"protocol": "http",
+							"host": [
+								"134",
+								"175",
+								"136",
+								"242"
+							],
+							"port": "9999",
+							"path": [
+								"DataConfigService",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetAllCfgSignalTemplates",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "accept-encoding",
+								"value": "gzip, deflate"
+							},
+							{
+								"key": "connection",
+								"value": "Keep-Alive"
+							},
+							{
+								"key": "content-length",
+								"value": "299",
+								"disabled": true
+							},
+							{
+								"key": "content-type",
+								"value": "text/xml; charset=utf-8"
+							},
+							{
+								"key": "expect",
+								"value": "100-continue"
+							},
+							{
+								"key": "host",
+								"value": "localhost:5555",
+								"disabled": true
+							},
+							{
+								"key": "soapaction",
+								"value": "\"http://tempuri.org/IDataConfigService/GetAllCfgSignalTemplates\""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\"><s:Body></s:Body></s:Envelope>"
+						},
+						"url": {
+							"raw": "http://134.175.136.242:9999/DataConfigService/",
+							"protocol": "http",
+							"host": [
+								"134",
+								"175",
+								"136",
+								"242"
+							],
+							"port": "9999",
+							"path": [
+								"DataConfigService",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetAllCfgSignalMeanings",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "accept-encoding",
+								"value": "gzip, deflate"
+							},
+							{
+								"key": "connection",
+								"value": "Keep-Alive"
+							},
+							{
+								"key": "content-length",
+								"value": "299",
+								"disabled": true
+							},
+							{
+								"key": "content-type",
+								"value": "text/xml; charset=utf-8"
+							},
+							{
+								"key": "expect",
+								"value": "100-continue"
+							},
+							{
+								"key": "host",
+								"value": "localhost:5555",
+								"disabled": true
+							},
+							{
+								"key": "soapaction",
+								"value": "\"http://tempuri.org/IDataConfigService/GetAllCfgSignalMeanings\""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\"><s:Body></s:Body></s:Envelope>"
+						},
+						"url": {
+							"raw": "http://134.175.136.242:9999/DataConfigService/",
+							"protocol": "http",
+							"host": [
+								"134",
+								"175",
+								"136",
+								"242"
+							],
+							"port": "9999",
+							"path": [
+								"DataConfigService",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetAllCfgEventTemplates",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "accept-encoding",
+								"value": "gzip, deflate"
+							},
+							{
+								"key": "connection",
+								"value": "Keep-Alive"
+							},
+							{
+								"key": "content-length",
+								"value": "299",
+								"disabled": true
+							},
+							{
+								"key": "content-type",
+								"value": "text/xml; charset=utf-8"
+							},
+							{
+								"key": "expect",
+								"value": "100-continue"
+							},
+							{
+								"key": "host",
+								"value": "localhost:5555",
+								"disabled": true
+							},
+							{
+								"key": "soapaction",
+								"value": "\"http://tempuri.org/IDataConfigService/GetAllCfgEventTemplates\""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\"><s:Body></s:Body></s:Envelope>"
+						},
+						"url": {
+							"raw": "http://134.175.136.242:9999/DataConfigService/",
+							"protocol": "http",
+							"host": [
+								"134",
+								"175",
+								"136",
+								"242"
+							],
+							"port": "9999",
+							"path": [
+								"DataConfigService",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetAllCfgEventConditions",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {
+							"content-type": true
+						}
+					},
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "content-type",
+								"value": "text/xml; charset=utf-8",
+								"type": "text"
+							},
+							{
+								"key": "expect",
+								"value": "100-continue",
+								"type": "text"
+							},
+							{
+								"key": "soapaction",
+								"value": "\"http://tempuri.org/IDataConfigService/GetAllCfgEventConditions\"",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\"><s:Body></s:Body></s:Envelope>",
+							"options": {
+								"raw": {
+									"language": "text"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://134.175.136.242:9999/DataConfigService/",
+							"protocol": "http",
+							"host": [
+								"134",
+								"175",
+								"136",
+								"242"
+							],
+							"port": "9999",
+							"path": [
+								"DataConfigService",
+								""
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "SX.ICBC",
+			"item": [
+				{
+					"name": "ups-powercut",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "text/plain",
+								"type": "text"
+							},
+							{
+								"key": "content-type",
+								"value": "text/xml; charset=utf-8",
+								"type": "text"
+							},
+							{
+								"key": "soapaction",
+								"value": "\"http://www.kstar.com.cn/IHistoryDataService/GetUPSPowerCutHistoryEvent\"",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\"><s:Body><GetUPSPowerCutHistoryEvent xmlns=\"http://www.kstar.com.cn\"><startTime>2019-01-01T20:51:00</startTime><endTime>2019-04-22T10:56:59.8431296+08:00</endTime><stationCodeArrayStr/></GetUPSPowerCutHistoryEvent></s:Body></s:Envelope>",
+							"options": {
+								"raw": {
+									"language": "xml"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5555/historydataservice/",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5555",
+							"path": [
+								"historydataservice",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetUPSPowerCutHistoryEvent",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "accept-encoding",
+								"value": "gzip, deflate"
+							},
+							{
+								"key": "connection",
+								"value": "Keep-Alive"
+							},
+							{
+								"key": "content-length",
+								"value": "299"
+							},
+							{
+								"key": "content-type",
+								"value": "text/xml; charset=utf-8"
+							},
+							{
+								"key": "expect",
+								"value": "100-continue"
+							},
+							{
+								"key": "host",
+								"value": "localhost:5555"
+							},
+							{
+								"key": "soapaction",
+								"value": "\"http://www.kstar.com.cn/IHistoryDataService/GetUPSPowerCutHistoryEvent\""
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\"><s:Body><GetUPSPowerCutHistoryEvent xmlns=\"http://www.kstar.com.cn\"><startTime>2020-12-20T20:51:00</startTime><endTime>2020-12-22T10:56:59.8431296+08:00</endTime><stationCodeArrayStr/></GetUPSPowerCutHistoryEvent></s:Body></s:Envelope>"
+						},
+						"url": {
+							"raw": "http://10.2.10.126:9999/HistoryDataService/",
+							"protocol": "http",
+							"host": [
+								"10",
+								"2",
+								"10",
+								"126"
+							],
+							"port": "9999",
+							"path": [
+								"HistoryDataService",
+								""
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

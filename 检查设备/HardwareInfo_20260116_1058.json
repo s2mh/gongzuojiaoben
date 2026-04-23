@@ -1,0 +1,64 @@
+﻿{
+    "ComputerName":  "DESKTOP-H4B048F",
+    "ScanTime":  "2026-01-16 10:58:51",
+    "Motherboard":  {
+                        "Manufacturer":  "TSINGHUA TONGFANG COMPUTER",
+                        "Product":  "B460-N2(J)",
+                        "SerialNumber":  " ",
+                        "Version":  "V1.1"
+                    },
+    "BIOS":  {
+                 "Manufacturer":  "American Megatrends Inc.",
+                 "SMBIOSBIOSVersion":  "J005NH6",
+                 "ReleaseDate":  "\/Date(1597190400000)\/",
+                 "SerialNumber":  "2200880001697700358"
+             },
+    "CPU":  {
+                "Name":  "Intel(R) Core(TM) i5-10500 CPU @ 3.10GHz",
+                "Manufacturer":  "GenuineIntel",
+                "NumberOfCores":  6,
+                "NumberOfLogicalProcessors":  12
+            },
+    "Memory":  {
+                   "CapacityGB":  16,
+                   "Manufacturer":  "Kingston",
+                   "PartNumber":  "TF26D4U9D8MEH-16    ",
+                   "Speed":  2667,
+                   "ConfiguredClockSpeed":  2667,
+                   "DeviceLocator":  "ChannelA-DIMM0"
+               },
+    "Disks":  [
+                  {
+                      "FriendlyName":  "ESO256GMFCH-E3C-2",
+                      "MediaType":  "SSD",
+                      "BusType":  "NVMe",
+                      "SizeGB":  238.5,
+                      "HealthStatus":  "Healthy",
+                      "OperationalStatus":  "OK"
+                  },
+                  {
+                      "FriendlyName":  "WDC WD10EZEX-08WN4A0",
+                      "MediaType":  "HDD",
+                      "BusType":  "SATA",
+                      "SizeGB":  931.5,
+                      "HealthStatus":  "Healthy",
+                      "OperationalStatus":  "OK"
+                  }
+              ],
+    "GPU":  [
+                {
+                    "Name":  "OrayIddDriver Device",
+                    "VRAM_MB":  0,
+                    "DriverVersion":  "17.1.58.818",
+                    "Status":  "OK",
+                    "AdapterCompatibility":  "Shanghai Best Oray Information Technology Co., Ltd."
+                },
+                {
+                    "Name":  "NVIDIA GeForce GTX 750",
+                    "VRAM_MB":  2048,
+                    "DriverVersion":  "32.0.15.6094",
+                    "Status":  "OK",
+                    "AdapterCompatibility":  "NVIDIA"
+                }
+            ]
+}
